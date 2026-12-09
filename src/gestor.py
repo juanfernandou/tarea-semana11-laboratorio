@@ -20,3 +20,6 @@ from src.equipo import Equipo
                 if dias_retraso <= 0:
                     return 0.0
                 return round(equipo.tarifa_multa_diaria * dias_retraso, 2)
+
+            def generar_resumen_turno(self) -> str:
+                return f"Responsable: {self.responsable} | Equipos prestados: {len(self._prestamos_activos)}"
